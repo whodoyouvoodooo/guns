@@ -1,0 +1,457 @@
+[
+  {
+    "file": "main_w_eq_c4.glb",
+    "preview": "main_w_eq_c4.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_crossbow.glb",
+    "preview": "main_w_eq_crossbow.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_decoy_thrown.glb",
+    "preview": "main_w_eq_decoy_thrown.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_drill_charge.glb",
+    "preview": "main_w_eq_drill_charge.png",
+    "objects": 3
+  },
+  {
+    "file": "main_w_eq_flash_thrown.glb",
+    "preview": "main_w_eq_flash_thrown.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_flash_world.glb",
+    "preview": "main_w_eq_flash_world.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_frag_thrown.glb",
+    "preview": "main_w_eq_frag_thrown.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_frag_world.glb",
+    "preview": "main_w_eq_frag_world.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_gas_thrown.glb",
+    "preview": "main_w_eq_gas_thrown.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_gas_world.glb",
+    "preview": "main_w_eq_gas_world.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_jokr.glb",
+    "preview": "main_w_eq_jokr.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_knife_thrown.glb",
+    "preview": "main_w_eq_knife_thrown.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_m32.glb",
+    "preview": "main_w_eq_m32.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_molotov_world.glb",
+    "preview": "main_w_eq_molotov_world.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_pila.glb",
+    "preview": "main_w_eq_pila.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_rock.glb",
+    "preview": "main_w_eq_rock.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_rock_thrown.glb",
+    "preview": "main_w_eq_rock_thrown.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_rock_world.glb",
+    "preview": "main_w_eq_rock_world.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_rpg.glb",
+    "preview": "main_w_eq_rpg.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_semtex_thrown.glb",
+    "preview": "main_w_eq_semtex_thrown.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_semtex_world.glb",
+    "preview": "main_w_eq_semtex_world.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_smoke.glb",
+    "preview": "main_w_eq_smoke.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_smoke_thrown.glb",
+    "preview": "main_w_eq_smoke_thrown.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_smoke_world.glb",
+    "preview": "main_w_eq_smoke_world.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_snapshot_piece1.glb",
+    "preview": "main_w_eq_snapshot_piece1.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_snapshot_piece2.glb",
+    "preview": "main_w_eq_snapshot_piece2.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_snapshot_piece3.glb",
+    "preview": "main_w_eq_snapshot_piece3.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_snapshot_piece4.glb",
+    "preview": "main_w_eq_snapshot_piece4.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_snapshot_thrown.glb",
+    "preview": "main_w_eq_snapshot_thrown.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_snapshot_thrown_fly.glb",
+    "preview": "main_w_eq_snapshot_thrown_fly.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_strela.glb",
+    "preview": "main_w_eq_strela.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_stun_thrown.glb",
+    "preview": "main_w_eq_stun_thrown.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_thermite_thrown.glb",
+    "preview": "main_w_eq_thermite_thrown.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_thermite_thrown2.glb",
+    "preview": "main_w_eq_thermite_thrown2.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_eq_thermite_world.glb",
+    "preview": "main_w_eq_thermite_world.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_lmg_bruenmk9.glb",
+    "preview": "main_w_lmg_bruenmk9.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_lmg_finn.glb",
+    "preview": "main_w_lmg_finn.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_lmg_holger.glb",
+    "preview": "main_w_lmg_holger.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_lmg_m91.glb",
+    "preview": "main_w_lmg_m91.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_lmg_mg34.glb",
+    "preview": "main_w_lmg_mg34.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_lmg_minigun.glb",
+    "preview": "main_w_lmg_minigun.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_lmg_pkm.glb",
+    "preview": "main_w_lmg_pkm.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_lmg_raal.glb",
+    "preview": "main_w_lmg_raal.png",
+    "objects": 4
+  },
+  {
+    "file": "main_w_lmg_sa86.glb",
+    "preview": "main_w_lmg_sa86.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_melee_knife_oscar.glb",
+    "preview": "main_w_melee_knife_oscar.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_molotov_thrown.glb",
+    "preview": "main_w_molotov_thrown.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_pist_357.glb",
+    "preview": "main_w_pist_357.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_pist_50gs.glb",
+    "preview": "main_w_pist_50gs.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_pist_m19.glb",
+    "preview": "main_w_pist_m19.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_pist_m1911.glb",
+    "preview": "main_w_pist_m1911.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_pist_renetti.glb",
+    "preview": "main_w_pist_renetti.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_pist_sykov.glb",
+    "preview": "main_w_pist_sykov.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_pist_x16.glb",
+    "preview": "main_w_pist_x16.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_rif_ak47.glb",
+    "preview": "main_w_rif_ak47.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_rif_an94.glb",
+    "preview": "main_w_rif_an94.png",
+    "objects": 3
+  },
+  {
+    "file": "main_w_rif_asval.glb",
+    "preview": "main_w_rif_asval.png",
+    "objects": 3
+  },
+  {
+    "file": "main_w_rif_cr56amax.glb",
+    "preview": "main_w_rif_cr56amax.png",
+    "objects": 3
+  },
+  {
+    "file": "main_w_rif_fal.glb",
+    "preview": "main_w_rif_fal.png",
+    "objects": 3
+  },
+  {
+    "file": "main_w_rif_famas.glb",
+    "preview": "main_w_rif_famas.png",
+    "objects": 3
+  },
+  {
+    "file": "main_w_rif_grau556.glb",
+    "preview": "main_w_rif_grau556.png",
+    "objects": 3
+  },
+  {
+    "file": "main_w_rif_kilo141.glb",
+    "preview": "main_w_rif_kilo141.png",
+    "objects": 3
+  },
+  {
+    "file": "main_w_rif_m13.glb",
+    "preview": "main_w_rif_m13.png",
+    "objects": 3
+  },
+  {
+    "file": "main_w_rif_m4a1.glb",
+    "preview": "main_w_rif_m4a1.png",
+    "objects": 4
+  },
+  {
+    "file": "main_w_rif_oden.glb",
+    "preview": "main_w_rif_oden.png",
+    "objects": 3
+  },
+  {
+    "file": "main_w_rif_ram7.glb",
+    "preview": "main_w_rif_ram7.png",
+    "objects": 3
+  },
+  {
+    "file": "main_w_rif_scar.glb",
+    "preview": "main_w_rif_scar.png",
+    "objects": 3
+  },
+  {
+    "file": "main_w_shot_725.glb",
+    "preview": "main_w_shot_725.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_shot_jak12.glb",
+    "preview": "main_w_shot_jak12.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_shot_model680.glb",
+    "preview": "main_w_shot_model680.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_shot_origin12.glb",
+    "preview": "main_w_shot_origin12.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_shot_r90.glb",
+    "preview": "main_w_shot_r90.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_shot_vlk.glb",
+    "preview": "main_w_shot_vlk.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_smg_aug.glb",
+    "preview": "main_w_smg_aug.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_smg_bizon.glb",
+    "preview": "main_w_smg_bizon.png",
+    "objects": 3
+  },
+  {
+    "file": "main_w_smg_cx9.glb",
+    "preview": "main_w_smg_cx9.png",
+    "objects": 3
+  },
+  {
+    "file": "main_w_smg_iso.glb",
+    "preview": "main_w_smg_iso.png",
+    "objects": 3
+  },
+  {
+    "file": "main_w_smg_mp5.glb",
+    "preview": "main_w_smg_mp5.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_smg_mp7.glb",
+    "preview": "main_w_smg_mp7.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_smg_p90.glb",
+    "preview": "main_w_smg_p90.png",
+    "objects": 3
+  },
+  {
+    "file": "main_w_smg_striker45.glb",
+    "preview": "main_w_smg_striker45.png",
+    "objects": 3
+  },
+  {
+    "file": "main_w_smg_uzi.glb",
+    "preview": "main_w_smg_uzi.png",
+    "objects": 3
+  },
+  {
+    "file": "main_w_smg_vector.glb",
+    "preview": "main_w_smg_vector.png",
+    "objects": 3
+  },
+  {
+    "file": "main_w_snip_ax50.glb",
+    "preview": "main_w_snip_ax50.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_snip_hdr.glb",
+    "preview": "main_w_snip_hdr.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_snip_kar98k.glb",
+    "preview": "main_w_snip_kar98k.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_snip_m14.glb",
+    "preview": "main_w_snip_m14.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_snip_mk2.glb",
+    "preview": "main_w_snip_mk2.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_snip_rytec.glb",
+    "preview": "main_w_snip_rytec.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_snip_sks.glb",
+    "preview": "main_w_snip_sks.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_snip_spr208.glb",
+    "preview": "main_w_snip_spr208.png",
+    "objects": 2
+  },
+  {
+    "file": "main_w_snip_svd.glb",
+    "preview": "main_w_snip_svd.png",
+    "objects": 2
+  }
+]
