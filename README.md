@@ -12,6 +12,10 @@ All 179 GLB files are in [`models/`](models/). Open one and choose **Download ra
 - `w_*`: world models
 - 179 GLBs, 1,663 animation clips. See the per-model [conversion manifest](conversion_manifest.csv).
 
+## Attachments
+
+[`attachments/`](attachments/) holds 250 MW2 weapon attachments as separate GLBs (optics, muzzles, magazines, lasers/lights, underbarrel, melee), built with the same PBR and KTX2 pipeline. See its [README](attachments/README.md).
+
 ## Materials and textures
 
 - **PBR materials:** opaque base color, OpenGL-style normal maps, and metallic/roughness maps derived from the Source phong exponent maps. Only materials that are really transparent in their Source VMT (`$translucent`, `$additive`, `$alphatest`) use `BLEND` or `MASK`. Everything else is `OPAQUE`.

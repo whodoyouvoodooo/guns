@@ -36,7 +36,7 @@ function fingerprint(g) {
 }
 
 const [origDir, ktxDir, ...only] = process.argv.slice(2);
-const files = only.length ? only : readdirSync(origDir).filter((f) => f.endsWith('.glb')).sort();
+const files = only.length ? only : readdirSync(origDir, { recursive: true }).map((f) => f.replaceAll('\\', '/')).filter((f) => f.endsWith('.glb') && !f.endsWith('.tmp.glb')).sort();
 let bad = 0, totalAnims = 0;
 for (const f of files) {
   if (!existsSync(join(ktxDir, f))) { console.log('MISSING', f); bad++; continue; }

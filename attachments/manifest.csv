@@ -1,0 +1,251 @@
+file,source_name,category,meshes,materials,glass_lenses
+lasers_lights/flashlight_1.glb,flashlight 1,lasers_lights,3,2,0
+lasers_lights/flashlight_2.glb,flashlight 2,lasers_lights,3,2,0
+lasers_lights/flashlight_mounted.glb,flashlight mounted,lasers_lights,3,2,0
+lasers_lights/flashlight_mounted2.glb,flashlight mounted2,lasers_lights,3,2,0
+lasers_lights/laser1.glb,laser1,lasers_lights,1,1,0
+lasers_lights/laser10.glb,laser10,lasers_lights,1,1,0
+lasers_lights/laser11.glb,laser11,lasers_lights,2,1,0
+lasers_lights/laser12.glb,laser12,lasers_lights,2,1,0
+lasers_lights/laser13.glb,laser13,lasers_lights,2,2,0
+lasers_lights/laser14.glb,laser14,lasers_lights,2,2,0
+lasers_lights/laser15.glb,laser15,lasers_lights,2,2,0
+lasers_lights/laser2.glb,laser2,lasers_lights,1,1,0
+lasers_lights/laser3.glb,laser3,lasers_lights,1,1,0
+lasers_lights/laser4.glb,laser4,lasers_lights,1,1,0
+lasers_lights/laser5.glb,laser5,lasers_lights,1,1,0
+lasers_lights/laser6.glb,laser6,lasers_lights,2,2,0
+lasers_lights/laser7.glb,laser7,lasers_lights,3,2,0
+lasers_lights/laser8.glb,laser8,lasers_lights,3,2,0
+lasers_lights/laser9.glb,laser9,lasers_lights,2,1,0
+lasers_lights/lasermount1.glb,lasermount1,lasers_lights,2,1,0
+lasers_lights/lasermount2.glb,lasermount2,lasers_lights,2,1,0
+lasers_lights/lasermount3.glb,lasermount3,lasers_lights,2,1,0
+lasers_lights/lasermount4.glb,lasermount4,lasers_lights,2,1,0
+lasers_lights/lasermount5.glb,lasermount5,lasers_lights,3,2,0
+lasers_lights/lasermount6.glb,lasermount6,lasers_lights,2,1,0
+lasers_lights/lasermount7.glb,lasermount7,lasers_lights,2,1,0
+lasers_lights/lasermount8.glb,lasermount8,lasers_lights,3,2,0
+lasers_lights/lasermount9.glb,lasermount9,lasers_lights,3,2,0
+lasers_lights/psflashlight.glb,psflashlight,lasers_lights,2,2,0
+lasers_lights/psflashlight2.glb,psflashlight2,lasers_lights,2,2,0
+magazines/50xs_xmag.glb,50xs xmag,magazines,4,3,0
+magazines/basp_drummag.glb,basp drummag,magazines,3,2,0
+magazines/bryson_890_xmag.glb,bryson 890 xmag,magazines,3,2,0
+magazines/chimera_xmag.glb,chimera xmag,magazines,4,3,0
+magazines/ebr_xmag.glb,EBR xmag,magazines,2,2,0
+magazines/fennec45_drum.glb,fennec45 drum,magazines,2,2,0
+magazines/ftac_xmag.glb,ftac xmag,magazines,3,2,0
+magazines/icarus_xmag.glb,icarus xmag,magazines,3,3,0
+magazines/kastov545_xmag.glb,kastov545 xmag,magazines,3,2,0
+magazines/kastov762_xmag.glb,kastov762 xmag,magazines,3,2,0
+magazines/lachman556_drummag.glb,lachman556 drummag,magazines,3,2,0
+magazines/lachman762_drummag.glb,lachman762 drummag,magazines,3,2,0
+magazines/lachman_556_xmag.glb,lachman 556 xmag,magazines,3,2,0
+magazines/lachman_762_xmag.glb,lachman 762 xmag,magazines,3,2,0
+magazines/lap_300_xmag.glb,LAP 300 xmag,magazines,3,2,0
+magazines/lms_xmag.glb,lms xmag,magazines,3,2,0
+magazines/m13b_xmag.glb,m13b xmag,magazines,4,3,0
+magazines/m4_xmag.glb,m4 xmag,magazines,3,2,0
+magazines/mcpr3000_xmag.glb,mcpr3000 xmag,magazines,2,2,0
+magazines/minibak_xmag.glb,minibak xmag,magazines,3,2,0
+magazines/mp5_drummag.glb,mp5 drummag,magazines,3,2,0
+magazines/mp5_xmag.glb,mp5 xmag,magazines,3,2,0
+magazines/mx9_xmag.glb,mx9 xmag,magazines,3,2,0
+magazines/p890_xmag.glb,p890 xmag,magazines,3,2,0
+magazines/raal_mg_xmag.glb,raal mg xmag,magazines,3,3,0
+magazines/raap_xmag.glb,raap xmag,magazines,4,4,0
+magazines/rpk_xmag.glb,rpk xmag,magazines,3,2,0
+magazines/signal_50_xmag.glb,signal 50 xmag,magazines,3,2,0
+magazines/so14_drummag.glb,so14 drummag,magazines,3,2,0
+magazines/so14_xmag.glb,so14 xmag,magazines,2,2,0
+magazines/stb_xmag.glb,STB xmag,magazines,4,4,0
+magazines/taq56_xmag.glb,taq56 xmag,magazines,3,2,0
+magazines/taqm_xmag.glb,taqm xmag,magazines,3,2,0
+magazines/taqv_drummag.glb,taqv drummag,magazines,3,2,0
+magazines/taqv_xmag.glb,taqv xmag,magazines,3,2,0
+magazines/vaznev9k_xmag.glb,vaznev9k xmag,magazines,3,2,0
+magazines/vel46_xmag.glb,vel46 xmag,magazines,3,2,0
+magazines/victus_xmag.glb,Victus xmag,magazines,3,3,0
+magazines/x12_drummag.glb,x12 drummag,magazines,3,2,0
+magazines/x12_xmag.glb,x12 xmag,magazines,3,2,0
+melee/melee1.glb,melee1,melee,1,1,0
+melee/melee2.glb,melee2,melee,1,1,0
+melee/melee3.glb,melee3,melee,1,1,0
+melee/melee4.glb,melee4,melee,1,1,0
+melee/melee5.glb,melee5,melee,1,1,0
+melee/melee6.glb,melee6,melee,1,1,0
+melee/melee7.glb,melee7,melee,1,1,0
+melee/melee8.glb,melee8,melee,1,1,0
+melee/melee9.glb,melee9,melee,1,1,0
+muzzles/comp10.glb,comp10,muzzles,1,1,0
+muzzles/comp11.glb,comp11,muzzles,1,1,0
+muzzles/comp12.glb,comp12,muzzles,1,1,0
+muzzles/comp13.glb,comp13,muzzles,1,1,0
+muzzles/comp14.glb,comp14,muzzles,1,1,0
+muzzles/comp15.glb,comp15,muzzles,1,1,0
+muzzles/comp16.glb,comp16,muzzles,1,1,0
+muzzles/comp17.glb,comp17,muzzles,1,1,0
+muzzles/comp18.glb,comp18,muzzles,1,1,0
+muzzles/comp19.glb,comp19,muzzles,1,1,0
+muzzles/comp2.glb,comp2,muzzles,1,1,0
+muzzles/comp20.glb,comp20,muzzles,1,1,0
+muzzles/comp21.glb,comp21,muzzles,1,1,0
+muzzles/comp22.glb,comp22,muzzles,1,1,0
+muzzles/comp23.glb,comp23,muzzles,1,1,0
+muzzles/comp24.glb,comp24,muzzles,1,1,0
+muzzles/comp25.glb,comp25,muzzles,1,1,0
+muzzles/comp26.glb,comp26,muzzles,1,1,0
+muzzles/comp27.glb,comp27,muzzles,1,1,0
+muzzles/comp28.glb,comp28,muzzles,1,1,0
+muzzles/comp29.glb,comp29,muzzles,1,1,0
+muzzles/comp3.glb,comp3,muzzles,1,1,0
+muzzles/comp30.glb,comp30,muzzles,1,1,0
+muzzles/comp31.glb,comp31,muzzles,1,1,0
+muzzles/comp32.glb,comp32,muzzles,1,1,0
+muzzles/comp33.glb,comp33,muzzles,1,1,0
+muzzles/comp34.glb,comp34,muzzles,1,1,0
+muzzles/comp35.glb,comp35,muzzles,1,1,0
+muzzles/comp36.glb,comp36,muzzles,1,1,0
+muzzles/comp37.glb,comp37,muzzles,1,1,0
+muzzles/comp38.glb,comp38,muzzles,1,1,0
+muzzles/comp4.glb,comp4,muzzles,1,1,0
+muzzles/comp5.glb,comp5,muzzles,1,1,0
+muzzles/comp6.glb,comp6,muzzles,1,1,0
+muzzles/comp7.glb,comp7,muzzles,1,1,0
+muzzles/comp8.glb,comp8,muzzles,1,1,0
+muzzles/comp9.glb,comp9,muzzles,1,1,0
+muzzles/comp_1.glb,comp 1,muzzles,1,1,0
+muzzles/flash1.glb,flash1,muzzles,1,1,0
+muzzles/flash10.glb,flash10,muzzles,1,1,0
+muzzles/flash11.glb,flash11,muzzles,1,1,0
+muzzles/flash12.glb,flash12,muzzles,1,1,0
+muzzles/flash13.glb,flash13,muzzles,1,1,0
+muzzles/flash14.glb,flash14,muzzles,1,1,0
+muzzles/flash15.glb,flash15,muzzles,1,1,0
+muzzles/flash16.glb,flash16,muzzles,1,1,0
+muzzles/flash17.glb,flash17,muzzles,1,1,0
+muzzles/flash18.glb,flash18,muzzles,1,1,0
+muzzles/flash19.glb,flash19,muzzles,1,1,0
+muzzles/flash2.glb,flash2,muzzles,1,1,0
+muzzles/flash3.glb,flash3,muzzles,1,1,0
+muzzles/flash4.glb,flash4,muzzles,1,1,0
+muzzles/flash5.glb,flash5,muzzles,1,1,0
+muzzles/flash6.glb,flash6,muzzles,1,1,0
+muzzles/flash7.glb,flash7,muzzles,1,1,0
+muzzles/flash8.glb,flash8,muzzles,1,1,0
+muzzles/flash9.glb,flash9,muzzles,1,1,0
+muzzles/shotgun_choke3.glb,shotgun choke3,muzzles,1,1,0
+muzzles/shotgun_choke_1.glb,shotgun choke 1,muzzles,1,1,0
+muzzles/shotgun_choke_2.glb,shotgun choke 2,muzzles,1,1,0
+muzzles/shotgun_choke_4.glb,shotgun choke 4,muzzles,1,1,0
+muzzles/silencer1.glb,silencer1,muzzles,1,1,0
+muzzles/sub3.glb,sub3,muzzles,1,1,0
+muzzles/sup10.glb,sup10,muzzles,1,1,0
+muzzles/sup11.glb,sup11,muzzles,1,1,0
+muzzles/sup12.glb,sup12,muzzles,1,1,0
+muzzles/sup13.glb,sup13,muzzles,1,1,0
+muzzles/sup14.glb,sup14,muzzles,1,1,0
+muzzles/sup15.glb,sup15,muzzles,2,2,0
+muzzles/sup16.glb,sup16,muzzles,1,1,0
+muzzles/sup17.glb,sup17,muzzles,1,1,0
+muzzles/sup18.glb,sup18,muzzles,1,1,0
+muzzles/sup19.glb,sup19,muzzles,1,1,0
+muzzles/sup2.glb,sup2,muzzles,1,1,0
+muzzles/sup20.glb,sup20,muzzles,1,1,0
+muzzles/sup21.glb,sup21,muzzles,1,1,0
+muzzles/sup22.glb,sup22,muzzles,1,1,0
+muzzles/sup23.glb,sup23,muzzles,1,1,0
+muzzles/sup24.glb,sup24,muzzles,1,1,0
+muzzles/sup25.glb,sup25,muzzles,1,1,0
+muzzles/sup26.glb,sup26,muzzles,1,1,0
+muzzles/sup27.glb,sup27,muzzles,1,1,0
+muzzles/sup28.glb,sup28,muzzles,1,1,0
+muzzles/sup29.glb,sup29,muzzles,1,1,0
+muzzles/sup30.glb,sup30,muzzles,1,1,0
+muzzles/sup31.glb,sup31,muzzles,1,1,0
+muzzles/sup32.glb,sup32,muzzles,1,1,0
+muzzles/sup33.glb,sup33,muzzles,1,1,0
+muzzles/sup34.glb,sup34,muzzles,1,1,0
+muzzles/sup35.glb,sup35,muzzles,1,1,0
+muzzles/sup4.glb,sup4,muzzles,1,1,0
+muzzles/sup6.glb,sup6,muzzles,1,1,0
+muzzles/sup7.glb,sup7,muzzles,1,1,0
+muzzles/sup8.glb,sup8,muzzles,1,1,0
+muzzles/sup9.glb,sup9,muzzles,1,1,0
+optics/cronen_zero_p_optic.glb,Cronen Zero-P Optic,optics,2,2,1
+optics/dmrscopetherm_1.glb,dmrscopetherm 1,optics,3,3,1
+optics/forge_tac_delta_4.glb,Forge Tac Delta 4,optics,3,3,1
+optics/holo1.glb,holo1,optics,2,2,1
+optics/holo4.glb,holo4,optics,2,2,1
+optics/holo5.glb,holo5,optics,2,2,1
+optics/holo_3.glb,holo 3,optics,2,2,1
+optics/holorange.glb,holorange,optics,3,3,1
+optics/holotherm.glb,holotherm,optics,3,3,1
+optics/hybrid3.glb,hybrid3,optics,7,5,1
+optics/hybrid5.glb,hybrid5,optics,4,2,1
+optics/hybrid6.glb,hybrid6,optics,5,3,1
+optics/hybrid_1.glb,hybrid 1,optics,5,3,1
+optics/hybrid_2.glb,hybrid 2,optics,6,4,1
+optics/hybrid_range1.glb,hybrid range1,optics,7,5,1
+optics/hybridtherm_1.glb,hybridtherm 1,optics,6,4,1
+optics/hyrbrid4.glb,hyrbrid4,optics,6,4,1
+optics/minired1.glb,minired1,optics,4,3,1
+optics/minired5.glb,minired5,optics,4,3,1
+optics/minired6.glb,minired6,optics,4,3,1
+optics/minired_2.glb,minired 2,optics,3,2,1
+optics/minired_3.glb,minired 3,optics,4,3,1
+optics/minired_4.glb,minired 4,optics,4,3,1
+optics/reflex8.glb,reflex8,optics,3,2,1
+optics/reflex_1.glb,reflex 1,optics,4,3,1
+optics/reflex_2.glb,reflex 2,optics,3,2,1
+optics/reflex_3.glb,reflex 3,optics,2,2,1
+optics/reflex_4.glb,reflex 4,optics,3,3,1
+optics/reflex_5.glb,reflex 5,optics,4,3,1
+optics/reflex_6.glb,reflex 6,optics,4,3,1
+optics/reflex_7.glb,reflex 7,optics,3,2,1
+optics/schlager_3_4x.glb,Schlager 3.4x,optics,2,2,1
+optics/schlager_night_view.glb,Schlager Night View,optics,2,2,1
+optics/scope1.glb,scope1,optics,2,2,1
+optics/scope10.glb,scope10,optics,2,2,1
+optics/scope11.glb,scope11,optics,2,2,1
+optics/scope3.glb,scope3,optics,2,2,1
+optics/scope4.glb,scope4,optics,2,2,1
+optics/scope5.glb,scope5,optics,5,4,1
+optics/scope6.glb,scope6,optics,3,3,1
+optics/scope7.glb,scope7,optics,4,3,1
+optics/scope8.glb,scope8,optics,2,2,1
+optics/scope9.glb,scope9,optics,2,2,1
+optics/scope_therm1.glb,scope therm1,optics,2,2,1
+optics/scpe2.glb,scpe2,optics,3,3,1
+optics/sns_therm_scope1.glb,sns therm scope1,optics,3,3,1
+optics/sz_aggressor_ir_optic.glb,SZ Aggressor-IR Optic,optics,2,2,1
+optics/sz_bullseye_optic.glb,SZ Bullseye Optic,optics,2,2,1
+optics/sz_lonewolf_optic.glb,SZ Lonewolf Optic,optics,2,2,1
+optics/teplo_op3_scope.glb,Teplo-op3 Scope,optics,2,2,1
+optics/vlk_4_0_optic.glb,VLK 4.0 Optic,optics,2,2,1
+optics/vx350_thermal_optic.glb,VX350 Thermal Optic,optics,4,3,1
+underbarrel/bipod3.glb,bipod3,underbarrel,1,1,0
+underbarrel/bipod_1.glb,bipod 1,underbarrel,1,1,0
+underbarrel/bipod_2.glb,bipod 2,underbarrel,1,1,0
+underbarrel/gripang1.glb,gripang1,underbarrel,1,1,0
+underbarrel/gripang2.glb,gripang2,underbarrel,1,1,0
+underbarrel/gripang3.glb,gripang3,underbarrel,1,1,0
+underbarrel/gripang4.glb,gripang4,underbarrel,1,1,0
+underbarrel/gripang5.glb,gripang5,underbarrel,1,1,0
+underbarrel/gripang6.glb,gripang6,underbarrel,1,1,0
+underbarrel/gripang7.glb,gripang7,underbarrel,1,1,0
+underbarrel/gripbipod.glb,gripbipod,underbarrel,1,1,0
+underbarrel/gripvert2.glb,gripvert2,underbarrel,1,1,0
+underbarrel/gripvert3.glb,gripvert3,underbarrel,1,1,0
+underbarrel/gripvert4.glb,gripvert4,underbarrel,1,1,0
+underbarrel/gripvert5.glb,gripvert5,underbarrel,1,1,0
+underbarrel/gripverts1.glb,gripverts1,underbarrel,1,1,0
+underbarrel/gripverts2.glb,gripverts2,underbarrel,1,1,0
+underbarrel/gripverts3.glb,gripverts3,underbarrel,1,1,0
+underbarrel/gripverts4.glb,gripverts4,underbarrel,1,1,0
+underbarrel/gripverts5.glb,gripverts5,underbarrel,1,1,0
+underbarrel/gripverts6.glb,gripverts6,underbarrel,1,1,0
+underbarrel/gripverts7.glb,gripverts7,underbarrel,1,1,0
+underbarrel/harbinger_d20.glb,Harbinger d20,underbarrel,1,1,0
+underbarrel/merc_foregrip.glb,Merc Foregrip,underbarrel,1,1,0

@@ -6,7 +6,7 @@ import { ALL_EXTENSIONS } from '@gltf-transform/extensions';
 import { ktx2 } from 'ktx2-encoder/gltf-transform';
 import sharp from 'sharp';
 import { readdirSync, statSync, existsSync, mkdirSync, renameSync } from 'node:fs';
-import { join } from 'node:path';
+import { join, dirname } from 'node:path';
 
 const [inDir, outDir, wi = '0', wn = '1'] = process.argv.slice(2);
 mkdirSync(outDir, { recursive: true });
@@ -24,10 +24,11 @@ const realLog = console.log;
 console.log = () => {};
 const say = (...a) => process.stderr.write(a.join(' ') + '\n');
 
-const files = readdirSync(inDir).filter((f) => f.endsWith('.glb')).sort();
+const files = readdirSync(inDir, { recursive: true }).map((f) => f.replaceAll('\\', '/')).filter((f) => f.endsWith('.glb') && !f.endsWith('.tmp.glb')).sort();
 for (let i = 0; i < files.length; i++) {
   if (i % +wn !== +wi) continue;
   const f = files[i], src = join(inDir, f), dst = join(outDir, f);
+  mkdirSync(dirname(dst), { recursive: true });
   if (existsSync(dst) && statSync(dst).mtimeMs > statSync(src).mtimeMs) { say('SKIP', f); continue; }
   const t0 = Date.now();
   try {
