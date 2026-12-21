@@ -1,29 +1,52 @@
 # ARC9 COD2019 GLB conversions
 
-This repository contains GLB conversions of the weapon and equipment models from the [ARC9 COD2019 pack](https://github.com/Seulyy/ARC9-COD2019).
+Game-ready GLB conversions of the weapon and equipment models from the [ARC9 COD2019 pack](https://github.com/Seulyy/ARC9-COD2019), with GPU-compressed textures.
 
-## Download
+![contact sheet](previews/contact-sheet.png)
 
-Download the full bundle from the [latest GitHub release](https://github.com/whodoyouvoodooo/guns/releases/latest/download/ARC9-COD2019-Weapon-GLBs.zip). The release archive contains 179 GLB files plus a conversion manifest.
+## Models
 
-## Contents
+All 179 GLB files are in [`models/`](models/). Open one and choose **Download raw**.
 
-- 179 GLB models, including first-person `c_` and world `w_` variants.
-- 1,663 named animation clips across the exported models.
-- 902 embedded images/textures.
-- 91 static world-model previews in [`previews/`](previews/), with a [contact sheet](previews/contact-sheet.png).
-- A per-model [conversion manifest](conversion_manifest.csv).
+- `c_*`: first-person viewmodels, with the full rig and animation clips (idle, fire, reload, draw, holster, inspect, melee, jam/unjam, mode switches, underbarrel actions)
+- `w_*`: world models
+- 179 GLBs, 1,663 animation clips. See the per-model [conversion manifest](conversion_manifest.csv).
 
-The compact animation export keeps primary actions where available, including idle, fire, reload, draw, holster, inspect, melee, jam/unjam, mode changes, and underbarrel actions. Source blend helpers, collision meshes, and secondary reload variants are omitted.
+## Materials and textures
 
-## Visual spot-check
+- **PBR materials:** opaque base color, OpenGL-style normal maps, and metallic/roughness maps derived from the Source phong exponent maps. Only materials that are really transparent in their Source VMT (`$translucent`, `$additive`, `$alphatest`) use `BLEND` or `MASK`. Everything else is `OPAQUE`.
+- **KTX2 / Basis UASTC textures** (`KHR_texture_basisu`, Zstandard supercompressed, with mipmaps). They stay compressed on the GPU (BC7 on desktop, ASTC on mobile). That's roughly **4× less VRAM** than PNG/JPEG/WebP textures, with near-lossless quality and no CPU image decode at load.
 
-The idle, fire, and reload clips were imported and rendered for one representative shotgun (725), handgun (50GS), rifle (M4A1), SMG (MP5), LMG (Bruen Mk9), and sniper (AX-50). This was a representative check; every clip was not reviewed frame by frame. The static previews show the corresponding world-model GLBs.
+### Loading
 
-Some Source models use separate parts and game-side attachment behavior. Those parts can appear offset in a standalone glTF viewer because the original game runtime logic is not included in GLB.
+KTX2 textures need an engine or loader that supports `KHR_texture_basisu`. Examples:
 
-## Conversion notes and attribution
+- three.js: `GLTFLoader` with `setKTX2Loader(new KTX2Loader().setTranscoderPath(...).detectSupport(renderer))`
+- Babylon.js: supported out of the box
+- Godot 4, and Unity or Unreal with glTFast or glTFRuntime
 
-Source: [Seulyy/ARC9-COD2019](https://github.com/Seulyy/ARC9-COD2019) and its shared weapon assets. The models were converted with Blender and Blender Source Tools, with resolved base-color textures embedded in the GLBs.
+Viewers that don't support the extension won't load these files. Roblox re-encodes textures on import and doesn't read KTX2.
 
-The upstream repository has no `LICENSE` file. This repository does not grant a license to the underlying Call of Duty assets; Call of Duty and related names and content belong to their respective rights holders. This is an unofficial fan conversion.
+## Verification
+
+- [`ktx2_verification.txt`](ktx2_verification.txt) compares each KTX2 GLB against the pre-compression export. Node hierarchy, skins (joints and inverse bind matrices), vertex and index data, and every animation channel's keyframe data are byte-identical. Transforms match to within 1e-4 (float noise). Every image is KTX2. Result: 179/179, 0 problems.
+- The M4A1 viewmodel (`main_c_rif_m4.glb`, 247 bones, 36 clips) was played side by side against the original in three.js using [`tools/anim.html`](tools/anim.html). Idle and reload animate the same frame for frame.
+- All 179 files were load-tested in three.js with every texture transcoded on the GPU.
+
+Some Source models use separate parts and game-side attachment logic. Those parts can sit offset in a standalone viewer, because the game's runtime logic isn't included. An example is the spare reload magazine parked away from the gun in viewmodels.
+
+## Pipeline
+
+The scripts are in [`tools/`](tools/):
+
+1. Crowbar decompiles the MDL files to QC/SMD.
+2. `make_material_manifest.py` resolves VMTs (including `Patch` includes), decodes VTFs, and bakes the base, normal and metallic/roughness textures.
+3. `convert_model.py`, running in Blender 4.5 with Blender Source Tools, imports the model and its animation clips, builds the PBR materials, and exports GLB. `rebuild_all.py` and `build_glb_pack.py` drive it for the whole pack.
+4. `ktx2_pack.mjs` (glTF-Transform + ktx2-encoder) re-encodes the textures to UASTC.
+5. `verify_pack.mjs` runs the structural comparison.
+
+## Attribution
+
+Source: [Seulyy/ARC9-COD2019](https://github.com/Seulyy/ARC9-COD2019) and its shared weapon assets.
+
+The upstream repository has no `LICENSE` file. This repository doesn't grant a license to the underlying Call of Duty assets. Call of Duty and related names and content belong to their respective rights holders. This is an unofficial fan conversion.

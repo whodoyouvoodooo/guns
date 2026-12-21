@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>M4 viewmodel animation check</title>
+<style>
+  body { margin:0; font:13px system-ui, Segoe UI, sans-serif; background:#14161a; color:#e6e8eb; display:flex; height:100vh; overflow:hidden; }
+  aside { width:230px; background:#1c1f25; border-right:1px solid #2b2f37; overflow:auto; padding:10px; flex:none; }
+  aside h1 { font-size:14px; margin:0 0 8px; }
+  aside button { display:block; width:100%; text-align:left; margin:2px 0; padding:5px 8px; background:#262a32; color:#e6e8eb; border:1px solid #2b2f37; border-radius:5px; cursor:pointer; font:inherit; }
+  aside button.on { background:#4ea1ff; color:#06121f; }
+  #views { flex:1; display:flex; }
+  .view { flex:1; position:relative; border-left:1px solid #2b2f37; }
+  .view canvas { display:block; width:100%; height:100%; }
+  .tag { position:absolute; top:10px; left:10px; background:rgba(10,12,16,.75); padding:6px 10px; border-radius:6px; }
+  #status { position:absolute; bottom:10px; left:10px; right:10px; background:rgba(10,12,16,.75); padding:6px 10px; border-radius:6px; font-size:12px; color:#b9bec7; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+               "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
+</script>
+</head>
+<body>
+<aside><h1>Clips</h1><div id="clips"></div></aside>
+<div id="views">
+  <div class="view" id="vA"><div class="tag">Original (PNG)</div></div>
+  <div class="view" id="vB"><div class="tag">KTX2 UASTC</div><div id="status">loading…</div></div>
+</div>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { KTX2Loader } from 'three/addons/loaders/KTX2Loader.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const params = new URLSearchParams(location.search);
+const file = params.get('f') || 'main_c_rif_m4.glb';
+const camera = new THREE.PerspectiveCamera(40, 1, 0.01, 2000);
+const target = new THREE.Vector3();
+const clock = new THREE.Clock();
+
+function makeView(el, url) {
+  const renderer = new THREE.WebGLRenderer({ antialias: true });
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  el.prepend(renderer.domElement);
+  const scene = new THREE.Scene(); scene.background = new THREE.Color(0x3b4048);
+  scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
+  const l = new THREE.DirectionalLight(0xffffff, 1.5); l.position.set(2, 3, 2); scene.add(l);
+  const controls = new OrbitControls(camera, renderer.domElement); controls.target = target;
+  const loader = new GLTFLoader().setKTX2Loader(new KTX2Loader().setTranscoderPath('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/libs/basis/').detectSupport(renderer));
+  return { el, renderer, scene, controls, loader, url };
+}
+const A = makeView(document.getElementById('vA'), 'm4_in/' + file);
+const B = makeView(document.getElementById('vB'), 'm4_out/' + file);
+const [ga, gb] = await Promise.all([A.loader.loadAsync(A.url), B.loader.loadAsync(B.url)]);
+for (const [v, g] of [[A, ga], [B, gb]]) { v.scene.add(g.scene); v.gltf = g; v.mixer = new THREE.AnimationMixer(g.scene); }
+
+function resize() { for (const v of [A, B]) { const r = v.el.getBoundingClientRect(); v.renderer.setSize(r.width, r.height, false); camera.aspect = r.width / r.height; } camera.updateProjectionMatrix(); }
+resize(); new ResizeObserver(resize).observe(document.getElementById('views'));
+
+// frame on the posed mesh of the first clip's first frame
+function frame() {
+  gb.scene.updateMatrixWorld(true);
+  // frame on the cluster of parts, ignoring outliers (the spare reload mag parked far away)
+  const boxes = [];
+  gb.scene.traverse(o => { if (o.isSkinnedMesh) { o.skeleton.update(); o.computeBoundingBox();
+    boxes.push(o.boundingBox.clone().applyMatrix4(o.matrixWorld)); } });
+  const centers = boxes.map(b => b.getCenter(new THREE.Vector3()));
+  const med = new THREE.Vector3(...[0, 1, 2].map(i => centers.map(c => c.getComponent(i)).sort((a, b) => a - b)[centers.length >> 1]));
+  const dists = centers.map(c => c.distanceTo(med)), cut = Math.max(dists.slice().sort((a, b) => a - b)[dists.length >> 1] * 3, 1e-3);
+  const box = new THREE.Box3(); boxes.forEach((b, i) => { if (dists[i] <= cut) box.union(b); });
+  const c = box.getCenter(new THREE.Vector3()), r = box.getSize(new THREE.Vector3()).length() / 2;
+  target.copy(c); camera.near = r / 100; camera.far = r * 100; camera.updateProjectionMatrix();
+  camera.position.copy(c).add(new THREE.Vector3(-0.6, 0.25, 1).normalize().multiplyScalar(r * 2.2));
+  A.controls.update(); B.controls.update();
+}
+
+const stats = [];
+gb.scene.traverse(o => { if (o.isSkinnedMesh) stats.push(o); });
+const tex = new Set(); gb.scene.traverse(o => { if (o.isMesh) [].concat(o.material).forEach(m => ['map', 'normalMap', 'roughnessMap'].forEach(k => m[k] && tex.add(m[k]))); });
+const compressed = [...tex].filter(t => t.isCompressedTexture).length;
+const status = document.getElementById('status');
+
+function play(name) {
+  for (const v of [A, B]) { v.mixer.stopAllAction(); const clip = v.gltf.animations.find(c => c.name === name); v.mixer.clipAction(clip).reset().play(); v.mixer.setTime(0); }
+  document.querySelectorAll('#clips button').forEach(b => b.classList.toggle('on', b.textContent === name));
+  const clip = gb.animations.find(c => c.name === name);
+  status.textContent = `${gb.animations.length} clips · ${stats.length} skinned meshes · ${stats[0]?.skeleton.bones.length} bones · ${compressed}/${tex.size} textures GPU-compressed · playing "${name}" (${clip.duration.toFixed(2)}s, ${clip.tracks.length} tracks)`;
+  window.__state = { clips: gb.animations.length, clipsA: ga.animations.length, bones: stats[0]?.skeleton.bones.length, skinned: stats.length, compressed, textures: tex.size, playing: name };
+}
+const list = document.getElementById('clips');
+for (const c of gb.animations) { const b = document.createElement('button'); b.textContent = c.name; b.onclick = () => play(c.name); list.appendChild(b); }
+play((gb.animations.find(c => /^idle$/i.test(c.name)) || gb.animations[0]).name);
+frame();
+
+(function loop() { requestAnimationFrame(loop); const dt = clock.getDelta(); for (const v of [A, B]) { v.mixer.update(dt); v.renderer.render(v.scene, camera); } })();
+</script>
+</body>
+</html>
