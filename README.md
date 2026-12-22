@@ -1,6 +1,6 @@
-# ARC9 COD2019 GLB conversions
+# GLB GUNS
 
-Game-ready GLB conversions of the weapon and equipment models from the [ARC9 COD2019 pack](https://github.com/Seulyy/ARC9-COD2019), plus a library of 250 MW2 weapon attachments. Every model has PBR materials and GPU-compressed KTX2 textures.
+Game-ready GLB GUNS, plus a library of 250 MW2 weapon attachments. Every model has PBR materials and GPU-compressed KTX2 textures.
 
 ![contact sheet](previews/contact-sheet.png)
 
@@ -407,9 +407,3 @@ The attachments come from MW2 (2022) and the weapons from MW2019. The tag names 
 | Encode textures to KTX2 UASTC | glTF-Transform + ktx2-encoder | [`ktx2_pack.mjs`](tools/ktx2_pack.mjs) |
 | Structural verification | Node | [`verify_pack.mjs`](tools/verify_pack.mjs) |
 | Stats and README tables | Python | [`glb_stats.py`](tools/glb_stats.py), [`build_readme.py`](tools/build_readme.py) |
-
-## Attribution
-
-Source: [Seulyy/ARC9-COD2019](https://github.com/Seulyy/ARC9-COD2019) and its shared weapon assets. Attachments come from an MW2 attachment asset library (Greyhound exports).
-
-The upstream repository has no `LICENSE` file. This repository doesn't grant a license to the underlying Call of Duty assets. Call of Duty and related names and content belong to their respective rights holders. This is an unofficial fan conversion.
